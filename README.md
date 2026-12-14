@@ -1,108 +1,112 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:1E293B,100:312E81&height=190&section=header&text=Flaelisnanda%20Dacio&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Engineering%20%C2%B7%20AI%20%C2%B7%20Mobile%20%C2%B7%20Power%20BI&descSize=16&descAlignY=58&descColor=38BDF8" alt="Flaelisnanda Dacio Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2E93,50:8B5CF6,100:06B6D4&height=200&section=header&text=Flaelisnanda%20Dacio&fontSize=44&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=AI%20%E2%80%A2%20Mobile%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20Computer%20Engineering&descSize=16&descAlignY=60&descColor=F8FAFC" alt="Flaelisnanda Dacio Banner" />
+</div>
+
+<div align="center">
+  <a href="https://github.com/Flaelisnanda">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=FF2E93&center=true&vCenter=true&width=640&lines=Engenharia+de+Computa%C3%A7%C3%A3o+%40+PUC-GO+%E2%9C%A8;Intelig%C3%AAncia+Artificial+%C2%B7+Mobile+%C2%B7+Power+BI+%F0%9F%9A%80;Building+AI%2C+React+Native+%26+Data+solutions+%F0%9F%92%A1;Python+%C2%B7+FastAPI+%C2%B7+Docker+%C2%B7+Security+%F0%9F%94%90;Bem-vindo(a)+ao+meu+GitHub!+%C2%B7+Welcome!+%F0%9F%91%8B" alt="Typing SVG" />
+  </a>
 </div>
 
 <div align="center">
   <a href="mailto:flaelisnandas@gmail.com">
-    <img src="https://img.shields.io/badge/Email-flaelisnandas%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=38BDF8" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-FF2E93?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://instagram.com/flaelisnanda_dacio">
-    <img src="https://img.shields.io/badge/Instagram-%40flaelisnanda__dacio-0D1117?style=flat-square&logo=instagram&logoColor=818CF8" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Goi%C3%A2nia%2C%20Brazil-0D1117?style=flat-square&logo=googlemaps&logoColor=38BDF8" alt="Location" />
-  <img src="https://img.shields.io/badge/PUC--GO-Computer%20Engineering-0D1117?style=flat-square&logo=academia&logoColor=818CF8" alt="PUC-GO" />
+  <img src="https://img.shields.io/badge/Goi%C3%A2nia%2C%20Brazil-06B6D4?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/PUC--GO-6366F1?style=for-the-badge&logo=academia&logoColor=white" alt="PUC-GO" />
 </div>
 
 <br/>
 
-### Sobre Mim · About Me
+## ✨ Sobre Mim · About Me
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>🇧🇷 Português</strong><br/><br/>
-      Estudante de <strong>Engenharia de Computação na PUC-GO</strong>, focada em transformar ideias em produtos funcionais, seguros e orientados a dados.<br/><br/>
-      Desenvolvo projetos envolvendo <strong>Inteligência Artificial</strong>, <strong>Desenvolvimento Mobile</strong>, <strong>Business Intelligence (Power BI)</strong>, <strong>APIs Backend</strong> e <strong>Segurança Aplicada</strong>.
+    <td width="54%" valign="middle">
+      <strong>🇧🇷 Português</strong><br/>
+      Estudante de <strong>Engenharia de Computação na PUC-GO</strong>, apaixonada por criar soluções modernas que unem <strong>Inteligência Artificial</strong>, <strong>Desenvolvimento Mobile</strong>, <strong>Power BI &amp; Dados</strong> e <strong>Segurança Aplicada</strong>.<br/><br/>
+      <strong>🇺🇸 English</strong><br/>
+      <strong>Computer Engineering student at PUC-GO</strong> (Brazil), focused on building dynamic, data-driven software across <strong>AI &amp; Automation</strong>, <strong>Mobile Apps (React Native)</strong>, <strong>Power BI</strong>, and <strong>Applied Security</strong>.<br/><br/>
+      🚀 <em>Sempre explorando novas tecnologias e transformando ideias em código.</em>
     </td>
-    <td width="50%" valign="top">
-      <strong>🇺🇸 English</strong><br/><br/>
-      <strong>Computer Engineering student at PUC-GO</strong> (Brazil), focused on building practical, secure, and data-driven software.<br/><br/>
-      My work spans <strong>Artificial Intelligence</strong>, <strong>Mobile Development</strong>, <strong>Business Intelligence (Power BI)</strong>, <strong>Backend APIs</strong>, and <strong>Applied Security</strong>.
+    <td width="46%" align="center" valign="middle">
+      <img src="./assets/dev-panel.svg" width="380" alt="Animated Dev Panel" />
     </td>
   </tr>
 </table>
 
 ---
 
-### Áreas de Foco · Focus Areas
+## ⚡ Tech Stack
 
-| Área · Area | Descrição · Overview |
-| :--- | :--- |
-| **AI & Automation** | Automação inteligente com LLMs (Google Gemini API) e scripts em Python · *Intelligent automation with LLMs and Python.* |
-| **Mobile & Full Stack** | Apps multiplataforma com React Native & Expo integrados a APIs Node.js e Python · *Cross-platform apps with React Native & REST APIs.* |
-| **Data & Power BI** | Dashboards interativos, modelagem de dados e visualização estratégica (Power BI, Streamlit, SQL) · *Dashboards, data modeling & analytics.* |
-| **Security & Backend** | Criptografia aplicada (AES-256-GCM, E2EE, mTLS), FastAPI, Flask e containers Docker · *Applied cryptography, APIs & Docker.* |
+<div align="center">
 
----
+**🤖 AI, Data & BI**
 
-### Tech Stack
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**Languages · Linguagens**
+**📱 Mobile & Web**
 
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=4B8BBE)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=flat-square&logo=cplusplus&logoColor=659AD2)
-![SQL](https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=sqlite&logoColor=38BDF8)
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=38BDF8)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-**AI, Data & BI**
+**🛠️ Backend, Security & DevOps**
 
-![Power BI](https://img.shields.io/badge/BI-Power%20BI-161B22?style=flat-square&labelColor=F2C811)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-161B22?style=flat-square&logo=googlegemini&logoColor=A78BFA)
-![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=38BDF8)
-![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=60A5FA)
-![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-1F2937?style=for-the-badge&logo=flask&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-**Mobile, Backend & Infra**
-
-![React Native](https://img.shields.io/badge/React%20Native-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-161B22?style=flat-square&logo=expo&logoColor=F8FAFC)
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=4ADE80)
-![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=F8FAFC)
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=2DD4BF)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=F8FAFC)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=38BDF8)
-![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=22C55E)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F97316)
+</div>
 
 ---
 
-### Projetos em Destaque · Featured Projects
+## 🚀 Projetos em Destaque · Featured Projects
 
 | Projeto · Project | Descrição · Description | Stack |
 | :--- | :--- | :--- |
-| **[LearnHub-TCS-II](https://github.com/Flaelisnanda/LearnHub-TCS-II)** | App mobile de trilhas de aprendizagem com modo offline-first, RBAC, certificados verificáveis e S3 · *Mobile learning-path platform with offline-first support & verified certificates.* | `React Native` `Expo` `Node.js` `SQLite` |
-| **[prospeccao-musical-goiania](https://github.com/Flaelisnanda/prospeccao-musical-goiania)** | Automação de prospecção comercial com Google Gemini AI e dashboard CRM interativo · *AI-powered lead prospecting automation & Streamlit CRM dashboard.* | `Python` `Gemini AI` `Streamlit` |
-| **[criptografia-trabalhofinal](https://github.com/Flaelisnanda/criptografia-trabalhofinal)** | Mensageiro corporativo seguro com E2EE, mTLS (TLS 1.3), PKI própria e Docker · *Containerized corporate messenger with E2EE, mTLS & custom PKI.* | `Python` `Docker` `Nginx` `Flask` |
-| **[Projeto-COFRE-AES](https://github.com/Flaelisnanda/Projeto-COFRE-AES)** | API REST de cofre corporativo de senhas com PBKDF2 e AES-256-GCM · *Corporate password vault REST API with authenticated encryption.* | `Python` `FastAPI` `Supabase` `Pytest` |
+| 📱 **[LearnHub-TCS-II](https://github.com/Flaelisnanda/LearnHub-TCS-II)** | App mobile de trilhas de aprendizagem com modo offline-first, RBAC, certificados verificáveis e S3 · *Mobile learning-path platform with offline-first support & verified certificates.* | `React Native` `Expo` `Node.js` `SQLite` |
+| 🤖 **[prospeccao-musical-goiania](https://github.com/Flaelisnanda/prospeccao-musical-goiania)** | Automação de prospecção comercial com Google Gemini AI e dashboard CRM interativo · *AI-powered lead prospecting automation & Streamlit CRM dashboard.* | `Python` `Gemini AI` `Streamlit` |
+| 🔐 **[criptografia-trabalhofinal](https://github.com/Flaelisnanda/criptografia-trabalhofinal)** | Mensageiro corporativo seguro com E2EE, mTLS (TLS 1.3), PKI própria e Docker · *Containerized corporate messenger with E2EE, mTLS & custom PKI.* | `Python` `Docker` `Nginx` `Flask` |
+| 🛡️ **[Projeto-COFRE-AES](https://github.com/Flaelisnanda/Projeto-COFRE-AES)** | API REST de cofre corporativo de senhas com PBKDF2 e AES-256-GCM · *Corporate password vault REST API with authenticated encryption.* | `Python` `FastAPI` `Supabase` `Pytest` |
 
 ---
 
-### GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Flaelisnanda&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=38BDF8&icon_color=818CF8&text_color=E2E8F0" alt="Flaelisnanda GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Flaelisnanda&layout=compact&bg_color=0D1117&border_color=30363D&title_color=38BDF8&text_color=E2E8F0&langs_count=6" alt="Flaelisnanda Most Used Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Flaelisnanda&show_icons=true&bg_color=0D1117&border_color=8B5CF6&title_color=FF2E93&icon_color=06B6D4&text_color=F8FAFC" alt="Flaelisnanda GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Flaelisnanda&layout=compact&bg_color=0D1117&border_color=06B6D4&title_color=FF2E93&text_color=F8FAFC&langs_count=6" alt="Flaelisnanda Most Used Languages" />
 </div>
 
 <br/>
 
 <div align="center">
-  <sub>Aberta a projetos, estágios e colaborações em <strong>IA, Mobile e Dados</strong> · <em>Open to projects, internships, and collaborations in AI, Mobile & Data.</em></sub>
+  <img height="165" src="https://streak-stats.demolab.com?user=Flaelisnanda&background=0D1117&border=FF2E93&ring=FF2E93&fire=06B6D4&currStreakLabel=38BDF8&sideLabels=F8FAFC&currStreakNum=FFFFFF&sideNums=F8FAFC&dates=94A3B8" alt="Flaelisnanda GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>✨ Aberta a projetos, estágios e colaborações em <strong>IA, Mobile e Dados</strong> · <em>Open to projects, internships, and collaborations in AI, Mobile & Data.</em></sub>
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,55:1E293B,100:0D1117&height=90&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:8B5CF6,100:FF2E93&height=110&section=footer" alt="Footer" />
 </div>
